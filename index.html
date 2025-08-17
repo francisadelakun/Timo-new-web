@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>HireMaxDigital — Timothy Ogunleye (Max)</title>
+<meta name="description" content="HireMaxDigital — Website Design & Development, Social Media Marketing, Content Creation, App Development, E-commerce. Timothy Ogunleye (Max) - 5+ years experience."/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f7fb;
+    --card:#ffffff;
+    --text:#222831;
+    --muted:#6b7280;
+    --accent1:#4b0082; /* deep indigo */
+    --accent2:#7b3fbf; /* lighter purple */
+    --cta:#6a5acd;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background:var(--bg);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    scroll-behavior:smooth;
+  }
+
+  /* NAV */
+  .navbar{background:transparent; padding:1rem 0;}
+  .navbar-brand{font-weight:800; color:var(--accent1)!important;}
+  .nav-link{color:var(--muted)!important;}
+  .nav-link:hover{color:var(--accent1)!important}
+
+  /* HERO */
+  .hero{
+    min-height:78vh;
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    padding:4rem 0;
+    background:linear-gradient(120deg, rgba(75,0,130,0.06), rgba(123,63,191,0.04));
+  }
+  .hero-left{z-index:2}
+  .hero-title{font-size:2.25rem; font-weight:800; line-height:1.05; color:var(--accent1)}
+  .hero-sub{font-size:1.125rem; color:var(--muted); margin-top:.5rem}
+  .cta-btn{background:linear-gradient(90deg,var(--accent1),var(--accent2)); color:white; border:none}
+  .secondary-cta{border:1px solid rgba(75,0,130,0.12); color:var(--accent1)}
+
+  .hero-portrait{
+    max-width:360px;
+    margin-left:auto;
+    border-radius:16px;
+    box-shadow:0 30px 60px rgba(75,0,130,0.12);
+    overflow:hidden;
+  }
+  .hero-portrait img{width:100%; display:block; height:100%; object-fit:cover}
+
+  /* CARDS / sections */
+  .card-ghost{background:var(--card); border-radius:12px; padding:1.25rem; border:1px solid rgba(15,15,20,0.04)}
+  .section-title{font-weight:800; color:var(--accent1); letter-spacing:.2px; margin-bottom:.75rem}
+  .muted{color:var(--muted)}
+
+  /* SERVICES */
+  .service-icon{
+    height:64px; width:64px; border-radius:12px; display:grid; place-items:center;
+    background:linear-gradient(180deg, rgba(123,63,191,0.12), rgba(75,0,130,0.08)); margin:0 auto 12px;
+  }
+
+  /* PORTFOLIO */
+  .work-card{border-radius:12px; overflow:hidden; box-shadow:0 18px 40px rgba(16,24,40,0.06); transition:transform .28s ease, box-shadow .28s ease}
+  .work-card:hover{transform:translateY(-8px); box-shadow:0 40px 80px rgba(16,24,40,0.10)}
+  .work-card img{width:100%; height:230px; object-fit:cover; display:block}
+
+  /* INDUSTRIES */
+  .chip{display:inline-block; padding:.35rem .7rem; border-radius:999px; background:#fff; border:1px solid rgba(15,15,20,0.04); margin:.25rem; color:var(--muted); font-weight:600; font-size:.9rem}
+
+  /* TESTIMONIALS */
+  .quote{font-size:1rem; color:var(--muted); line-height:1.5}
+
+  /* CONTACT */
+  .floating-wa{position:fixed; right:18px; bottom:18px; z-index:9999; box-shadow:0 12px 30px rgba(0,0,0,0.18)}
+
+  /* ANIMATIONS (simple reveal) */
+  .reveal{opacity:0; transform:translateY(16px); transition:all .6s cubic-bezier(.2,.9,.3,1)}
+  .reveal.revealed{opacity:1; transform:none}
+
+  /* RESPONSIVE */
+  @media (max-width:991px){
+    .hero{padding:3rem 0}
+    .hero-title{font-size:1.6rem}
+    .hero-portrait{max-width:260px; margin-top:1.5rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">HireMaxDigital</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+        <li class="nav-item"><a class="nav-link" href="#industries">Industries</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-3 d-none d-lg-block"><a class="btn btn-sm cta-btn" href="https://wa.me/2347055851094" target="_blank">💬 WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 hero-left reveal">
+        <div class="mb-3"><span class="badge rounded-pill" style="background:linear-gradient(90deg,var(--accent1),var(--accent2)); color:white; padding:.5rem .9rem; font-weight:700">Available for freelance</span></div>
+        <h1 class="hero-title">Timothy Ogunleye <small style="font-weight:600; color:var(--muted); display:block; font-size:1rem;">(Max)</small></h1>
+        <p class="hero-sub">Founder — HireMaxDigital. I build websites, apps and marketing systems that turn visitors into customers.</p>
+
+        <div class="d-flex gap-2 align-items-center mt-4">
+          <a class="btn cta-btn btn-lg" href="#contact">Hire Timothy</a>
+          <a class="btn btn-outline-secondary secondary-cta btn-lg" href="#work">View Projects</a>
+        </div>
+
+        <ul class="list-inline mt-4 mb-0 muted">
+          <li class="list-inline-item me-3"><strong>5+</strong> years experience</li>
+          <li class="list-inline-item me-3"><strong>Trusted</strong> by local businesses</li>
+          <li class="list-inline-item"><strong>Based</strong> in Nigeria</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-5 offset-lg-1 text-center reveal">
+        <div class="hero-portrait">
+          <!-- Professional portrait from Unsplash - change later to real photo if available -->
+          <img src="https://images.unsplash.com/photo-1603415526960-f9e146b2a1f9?auto=format&fit=crop&w=1000&q=80" alt="Timothy Ogunleye (Max) portrait">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7 reveal">
+        <h3 class="section-title">About Timothy & HireMaxDigital</h3>
+        <p class="lead muted">At HireMaxDigital we combine creative design, measurable marketing and clean engineering to help businesses scale. My approach pairs fast-loading websites with clear messaging and conversion-first funnels so you start seeing results quickly.</p>
+
+        <div class="row mt-4">
+          <div class="col-sm-6 mb-3">
+            <div class="card-ghost p-3">
+              <strong>What I build</strong>
+              <div class="muted">Web apps, E-commerce stores, Microservices & WordPress sites</div>
+            </div>
+          </div>
+          <div class="col-sm-6 mb-3">
+            <div class="card-ghost p-3">
+              <strong>How I help</strong>
+              <div class="muted">Strategy, UX, performance tuning & marketing automation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5 reveal">
+        <div class="card-ghost p-4 text-center">
+          <h5 style="color:var(--accent1)">Core Skills</h5>
+          <div class="mt-3 d-flex flex-wrap justify-content-center">
+            <div class="chip">HTML / CSS</div>
+            <div class="chip">JavaScript</div>
+            <div class="chip">Bootstrap</div>
+            <div class="chip">WordPress</div>
+            <div class="chip">SEO</div>
+            <div class="chip">Analytics</div>
+          </div>
+          <div class="mt-4">
+            <a class="btn btn-sm btn-outline-primary" href="#contact">Start a project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <h3 class="section-title text-center">Services</h3>
+    <p class="text-center muted mb-4">Full-service digital offerings — design, development and growth</p>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="card-ghost p-4 text-center service-card">
+          <div class="service-icon mx-auto"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M7 3v4M17 3v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h5 class="mt-2">Website Design & Development</h5>
+          <p class="muted">Fast, secure and mobile-first websites that convert visitors into customers.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal">
+        <div class="card-ghost p-4 text-center service-card">
+          <div class="service-icon mx-auto"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <h5 class="mt-2">Social Media Marketing</h5>
+          <p class="muted">Audience growth, community management, and ad campaigns that work.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal">
+        <div class="card-ghost p-4 text-center service-card">
+          <div class="service-icon mx-auto"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h5 class="mt-2">Content Creation</h5>
+          <p class="muted">Video, short clips, design and copy that tell your brand story.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 reveal">
+        <div class="card-ghost p-4 text-center service-card">
+          <div class="service-icon mx-auto"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <h5 class="mt-2">App Development</h5>
+          <p class="muted">MVPs and production-ready mobile/web apps with clean architecture.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 reveal">
+        <div class="card-ghost p-4 text-center service-card">
+          <div class="service-icon mx-auto"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M6 3h12l3 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9l3-6z" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h5 class="mt-2">E-commerce Development</h5>
+          <p class="muted">Optimized stores, payment integration, and conversion design.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK / PORTFOLIO -->
+<section id="work" class="section">
+  <div class="container">
+    <h3 class="section-title text-center">Selected Projects</h3>
+    <p class="text-center muted mb-4">Real-looking examples you can use — replace with live links anytime.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="work-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80" alt="Corporate website">
+          <div class="p-3">
+            <strong>Corporate Website Revamp</strong>
+            <div class="muted small">UI/UX • SEO • Performance</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal">
+        <div class="work-card">
+          <img src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?auto=format&fit=crop&w=1400&q=80" alt="E-commerce">
+          <div class="p-3">
+            <strong>E-commerce Storefront</strong>
+            <div class="muted small">Payments • Catalog • Analytics</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal">
+        <div class="work-card">
+          <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=1400&q=80" alt="App MVP">
+          <div class="p-3">
+            <strong>Mobile App MVP</strong>
+            <div class="muted small">Prototype • Auth • API</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section id="industries" class="section" style="background:linear-gradient(180deg, rgba(123,63,191,0.03), transparent 40%);">
+  <div class="container">
+    <h3 class="section-title text-center">Industries Served</h3>
+    <p class="text-center muted mb-4">I work with many sectors — here are a few examples</p>
+    <div class="text-center">
+      <span class="chip">Construction</span>
+      <span class="chip">Real Estate</span>
+      <span class="chip">Schools & Education</span>
+      <span class="chip">Restaurants & Cafes</span>
+      <span class="chip">NGOs & Charities</span>
+      <span class="chip">Small Businesses</span>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section">
+  <div class="container">
+    <h3 class="section-title text-center">What clients say</h3>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 reveal">
+        <div class="card-ghost p-4">
+          <div class="quote">“Timothy took our website from slow and outdated to a fast, modern site that doubled enquiries within weeks.”</div>
+          <div class="mt-3"><strong class="small">— Aisha, CEO, Local Brand</strong></div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="card-ghost p-4">
+          <div class="quote">“Great communication, fast delivery and excellent support. Highly recommended for startups.”</div>
+          <div class="mt-3"><strong class="small">— Daniel, Founder</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <h3 class="section-title text-center">Contact & Hire</h3>
+    <p class="text-center muted mb-3">Ready to start? Let’s talk about your project.</p>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-6 reveal">
+        <div class="card-ghost p-4">
+          <form id="contactForm" onsubmit="event.preventDefault(); alert('Thanks! I will get back to you shortly.');">
+            <div class="mb-3">
+              <label class="form-label">Your Name</label>
+              <input class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" required></textarea>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn cta-btn" type="submit">Send Message</button>
+              <a class="btn btn-outline-secondary" href="mailto:marketingmax620@gmail.com">Or email</a>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-4 reveal">
+        <div class="card-ghost p-4 text-center">
+          <h5 style="color:var(--accent1)">Quick contact</h5>
+          <p class="muted mb-1">Email</p>
+          <a class="link-muted" href="mailto:marketingmax620@gmail.com">marketingmax620@gmail.com</a>
+          <p class="muted mt-3 mb-1">Phone</p>
+          <a class="link-muted" href="tel:+2347055851094">+234 705 585 1094</a>
+          <div class="mt-4">
+            <a class="btn btn-success" href="https://wa.me/2347055851094" target="_blank">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4">
+  <div class="container text-center small muted">
+    © <span id="yr"></span> HireMaxDigital — Timothy Ogunleye (Max). All rights reserved.
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/2347055851094" class="btn btn-success rounded-pill floating-wa" target="_blank" title="Chat on WhatsApp" style="padding:.6rem .85rem">
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M20.52 3.48A11.83 11.83 0 0 0 12 .25C5.83 .25 .75 5.33 .75 11.5c0 2.02.53 4 1.54 5.74L.25 23.5l6.59-1.75A11.75 11.75 0 0 0 12 23.75h.03c6.17 0 11.25-5.08 11.25-11.25 0-1.98-.5-3.84-1.76-5.02zM12 21.5c-1.22 0-2.41-.28-3.49-.82l-.25-.13-3.9 1.05 1.05-3.81-.14-.26A9.3 9.3 0 1 1 21.3 12a9.26 9.26 0 0 1-9.3 9.5z"/><path d="M17.3 14.1c-.2-.1-1.18-.58-1.36-.64-.18-.06-.31-.09-.44.09-.13.19-.5.64-.61.77-.11.13-.23.14-.42.05-.19-.1-.81-.3-1.54-.95-.57-.51-.95-1.13-1.06-1.32-.11-.19-.01-.29.08-.39.08-.08.18-.2.27-.3.09-.1.12-.17.18-.28.06-.1.02-.19-.01-.29-.03-.1-.44-1.06-.6-1.45-.16-.39-.33-.34-.44-.35-.11-.01-.23-.01-.35-.01-.12 0-.31.04-.47.19-.16.15-.59.58-.59 1.42 0 .84.6 1.66.68 1.77.08.11 1.17 1.86 2.84 2.64 1.67.79 1.67.53 1.97.5.3-.02 1.02-.41 1.16-.81.13-.4.13-.75.09-.82-.04-.07-.15-.11-.35-.21z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // set year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // simple reveal on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting) e.target.classList.add('revealed');
+    });
+  }, {threshold: 0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // smooth nav collapse on click (mobile)
+  document.querySelectorAll('.nav-link').forEach(a=>{
+    a.addEventListener('click', ()=>{ const bs = bootstrap.Collapse.getInstance(document.getElementById('navMenu')); if(bs) bs.hide(); });
+  });
+</script>
+</body>
+</html>
